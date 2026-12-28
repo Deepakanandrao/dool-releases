@@ -12,9 +12,13 @@ Each tool can be turned off in Settings → General.
 
 ## Screenshots
 
-| Menu bar panel | Audio settings | General settings |
-| --- | --- | --- |
-| ![Menu bar panel](screenshots/panel.png) | ![Audio settings](screenshots/audio.png) | ![General settings](screenshots/general.png) |
+| Menu bar panel | Audio settings |
+| --- | --- |
+| ![Menu bar panel](screenshots/panel.png) | ![Audio settings](screenshots/audio.png) |
+
+| GPU Memory settings | General settings |
+| --- | --- |
+| ![GPU Memory settings](screenshots/gpu.png) | ![General settings](screenshots/general.png) |
 
 ## Download
 
@@ -25,6 +29,6 @@ Get the latest `Dool-<version>.dmg` from [Releases](../../releases/latest), open
 - Input Monitoring and Accessibility, for Remote Keys.
 - Microphone, for Audio's live level meters. Dool never records or stores audio.
 
-GPU Memory also needs a small helper installed once with administrator rights.
+GPU Memory also needs a small helper. Install it once from Settings → GPU Memory → **Install Helper…**; macOS asks for an administrator password. The same page removes it. The helper's scripts are also attached to each release as `gpu-helper.zip` if you'd like to read them or install by hand.
 
 This repository holds releases only.
